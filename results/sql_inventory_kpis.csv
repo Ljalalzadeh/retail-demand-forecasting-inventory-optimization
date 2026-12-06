@@ -1,0 +1,5 @@
+policy,evaluations,total_cost,average_cost,total_shortage,total_overage,fill_rate
+Forecast-Based Newsvendor,240,63297.0,263.74,3080.0,47897.0,97.66
+ML Point Forecast,240,71850.0,299.38,9363.0,25035.0,92.89
+Previous 28-Day Sales,240,97428.0,405.95,16007.0,17393.0,87.84
+Historical Newsvendor,240,119124.0,496.35,656.0,115844.0,99.5

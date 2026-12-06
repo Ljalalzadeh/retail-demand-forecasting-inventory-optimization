@@ -1,0 +1,21 @@
+item,policy,total_cost
+FOODS_2_019,Forecast-Based Newsvendor,1052.0
+FOODS_2_197,Previous 28-Day Sales,1412.0
+FOODS_3_080,Forecast-Based Newsvendor,1041.0
+FOODS_3_090,ML Point Forecast,7482.0
+FOODS_3_099,Forecast-Based Newsvendor,876.0
+FOODS_3_120,Forecast-Based Newsvendor,5847.0
+FOODS_3_202,Forecast-Based Newsvendor,2521.0
+FOODS_3_252,ML Point Forecast,1378.0
+FOODS_3_318,Forecast-Based Newsvendor,4148.0
+FOODS_3_319,Forecast-Based Newsvendor,2277.0
+FOODS_3_491,Forecast-Based Newsvendor,2490.0
+FOODS_3_541,ML Point Forecast,4849.0
+FOODS_3_555,ML Point Forecast,628.0
+FOODS_3_586,Forecast-Based Newsvendor,3894.0
+FOODS_3_587,ML Point Forecast,1900.0
+FOODS_3_635,ML Point Forecast,4136.0
+FOODS_3_714,ML Point Forecast,1068.0
+FOODS_3_723,Forecast-Based Newsvendor,2151.0
+FOODS_3_741,Previous 28-Day Sales,2543.0
+FOODS_3_808,Forecast-Based Newsvendor,6092.0

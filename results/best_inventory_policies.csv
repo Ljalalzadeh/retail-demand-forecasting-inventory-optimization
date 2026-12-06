@@ -1,0 +1,6 @@
+Policy,Total_Cost,Average_Cost,Shortage_Cost,Overage_Cost
+Previous 28-Day Sales,33400.0,139.16666666666666,1,1
+ML Point Forecast,43761.0,182.3375,2,1
+Forecast-Based Newsvendor,63297.0,263.7375,5,1
+Forecast-Based Newsvendor,78697.0,327.90416666666664,10,1
+Forecast-Based Newsvendor,109497.0,456.2375,20,1

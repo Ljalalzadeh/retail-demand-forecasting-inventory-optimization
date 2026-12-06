@@ -1,0 +1,21 @@
+Policy,Total_Cost,Average_Cost,Shortage_Cost,Overage_Cost
+Forecast-Based Newsvendor,50977.0,212.40416666666667,1,1
+Historical Newsvendor,116500.0,485.4166666666667,1,1
+ML Point Forecast,34398.0,143.325,1,1
+Previous 28-Day Sales,33400.0,139.16666666666666,1,1
+Forecast-Based Newsvendor,54057.0,225.2375,2,1
+Historical Newsvendor,117156.0,488.15,2,1
+ML Point Forecast,43761.0,182.3375,2,1
+Previous 28-Day Sales,49407.0,205.8625,2,1
+Forecast-Based Newsvendor,63297.0,263.7375,5,1
+Historical Newsvendor,119124.0,496.35,5,1
+ML Point Forecast,71850.0,299.375,5,1
+Previous 28-Day Sales,97428.0,405.95,5,1
+Forecast-Based Newsvendor,78697.0,327.90416666666664,10,1
+Historical Newsvendor,122404.0,510.01666666666665,10,1
+ML Point Forecast,118665.0,494.4375,10,1
+Previous 28-Day Sales,177463.0,739.4291666666667,10,1
+Forecast-Based Newsvendor,109497.0,456.2375,20,1
+Historical Newsvendor,128964.0,537.35,20,1
+ML Point Forecast,212295.0,884.5625,20,1
+Previous 28-Day Sales,337533.0,1406.3875,20,1
