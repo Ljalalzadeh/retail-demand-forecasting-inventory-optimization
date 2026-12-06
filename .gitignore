@@ -1,0 +1,24 @@
+# Raw data
+data/*.csv
+data/*.zip
+
+# Local databases
+*.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Credentials
+.env
+kaggle.json
+
+# Operating system files
+.DS_Store
